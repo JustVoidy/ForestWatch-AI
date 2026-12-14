@@ -1,0 +1,9 @@
+{
+  "test_macro_f1": 0.9241,
+  "best_val_macro_f1": 1.0,
+  "model_size_mb": 42.72,
+  "cpu_inference_ms": 9.09,
+  "num_train": 525,
+  "num_val": 112,
+  "num_test": 113
+}
